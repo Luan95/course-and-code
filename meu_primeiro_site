@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Meu segundo site EM EMPREENDEDORISMO">
+        <meta name="author" content="Luan Agra L.M">
+        <meta name="keywords" content="Empreendedorismo">
+        <title>Meu segundo site</title>
+    </head>
+    <body>
+       <h1>Bem-vindo ao meu site sobre Empreendedorismo!</h1>
+       <p>Aqui você encontrará recursos e informações valiosas para se tornar um empreendedor de sucesso.</p>  
+       <hr>
+         <h2>O que é empreendedorismo?</h2>
+         <p>Empreendedorismo é a capacidade de identificar oportunidades de negócio e transformá-las em realidade, assumindo riscos e inovando.
+            <br>    O empreendedor é alguém que busca constantemente por soluções criativas e eficientes para problemas existentes, além de estar disposto a aprender e se adaptar às mudanças do mercado.
+            <p>O empreendedor deve ter uma mentalidade aberta e estar disposto a experimentar novas abordagens, mesmo que isso signifique falhar algumas vezes ao longo do caminho.</p>
+         </p>
+         <p>Existem diferentes tipos de empreendedorismo, como o social, o digital, o corporativo, entre outros. Cada um deles possui suas próprias características e desafios, mas todos compartilham a mesma essência de buscar inovação e criar valor para a sociedade.</p>
+         <p>O empreendedor deve estar atento às tendências do mercado e às necessidades dos consumidores, adaptando suas estratégias conforme necessário.</p>
+         <p>Além disso, é fundamental que o empreendedor desenvolva habilidades de liderança e gestão, pois isso será crucial para o sucesso de sua empreitada.</p>
+         <h2>Características de um empreendedor</h2>
+         <ul>
+             <li>Iniciativa</li>
+             <li>Persistência</li>
+             <li>Capacidade de planejamento</li>
+         </ul>
+         <h2>Dicas para empreendedores iniciantes</h2>
+         <ol>
+            
+             <li>Pesquise e conheça bem o mercado</li>
+             <li>Elabore um plano de negócios sólido</li>
+             <li>Busque mentores e networking</li>
+                <li>Esteja disposto a aprender com os erros</li>
+                <li>Foque no cliente e na qualidade do produto/serviço</li>
+                <li>Tenha um plano de marketing eficaz</li>
+         </ol>
+<h3>Conclusão</h3>
+         <p>O empreendedorismo é uma jornada desafiadora, mas gratificante. Com as dicas e informações certas, você pode trilhar o caminho do sucesso.</p>
+    </body>
+</html>
